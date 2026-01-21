@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 
 @Component({
-  selector: 'aviva-tester-comp',
+  selector: 'nx-demo-tester-comp',
   imports: [],
   templateUrl: './tester.html',
   styleUrl: './tester.scss',

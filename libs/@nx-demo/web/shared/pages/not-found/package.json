@@ -1,0 +1,8 @@
+{
+  "name": "@nx-demo-web-shared-pages/not-found",
+  "version": "0.0.1",
+  "peerDependencies": {
+    "@angular/core": "^21.1.0"
+  },
+  "sideEffects": false
+}

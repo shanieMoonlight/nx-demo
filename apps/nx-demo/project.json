@@ -8,7 +8,9 @@
   "targets": {
     "build": {
       "executor": "@angular/build:application",
-      "outputs": ["{options.outputPath}"],
+      "outputs": [
+        "{options.outputPath}"
+      ],
       "options": {
         "outputPath": "dist/apps/nx-demo",
         "browser": "apps/nx-demo/src/main.ts",
@@ -20,7 +22,9 @@
             "input": "apps/nx-demo/public"
           }
         ],
-        "styles": ["apps/nx-demo/src/styles.scss"],
+        "styles": [
+          "apps/nx-demo/src/styles.scss"
+        ],
         "server": "apps/nx-demo/src/main.server.ts",
         "ssr": {
           "entry": "apps/nx-demo/src/server.ts"
@@ -41,7 +45,8 @@
               "maximumError": "8kb"
             }
           ],
-          "outputHashing": "all"
+          "outputHashing": "all",
+          "serviceWorker": "apps/nx-demo/ngsw-config.json"
         },
         "development": {
           "optimization": false,
@@ -69,7 +74,9 @@
     },
     "test": {
       "executor": "@nx/jest:jest",
-      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
+      "outputs": [
+        "{workspaceRoot}/coverage/{projectRoot}"
+      ],
       "options": {
         "jestConfig": "apps/nx-demo/jest.config.cts",
         "tsConfig": "apps/nx-demo/tsconfig.spec.json"

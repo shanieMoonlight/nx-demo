@@ -16,7 +16,19 @@
     "baseUrl": ".",
     "paths": {
       "@nx-demo/generators-utils": ["libs/tools/generators/src/index.ts"],
-      "@nx-demo/shortcuts-plugin": ["tools/shortcuts-plugin/src/index.ts"]
+      "@nx-demo/shortcuts-plugin": ["tools/shortcuts-plugin/src/index.ts"],
+      "@nx-demo-web-core/config": [
+        "libs/@nx-demo/web/@core/config/src/index.ts"
+      ],
+      "@nx-demo-web-core/config/images": [
+        "libs/@nx-demo/web/@core/config/images/src/index.ts"
+      ],
+      "@nx-demo-web-core/config/constants": [
+        "libs/@nx-demo/web/@core/config/constants/src/index.ts"
+      ],
+      "@nx-demo-web-shared-pages/not-found": [
+        "libs/@nx-demo/web/shared/pages/not-found/src/index.ts"
+      ]
     }
   },
   "exclude": ["node_modules", "tmp"]
